@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T08:39:49.680934-08:00",
+    "last_updated": "2026-12-11T09:54:14.091660-08:00",
     "username": "bonelifer",
-    "total_discoveries": 2004,
+    "total_discoveries": 2018,
     "total_graduated": 73
   },
   "catalog": {
@@ -1449,13 +1449,13 @@
     "paul simon": {
       "artist": "Paul Simon",
       "first_discovered": "03 Apr 2026, 22:18",
-      "last_listened": "08 Dec 2026, 20:30",
-      "track": "Insomniac’s Lullaby",
+      "last_listened": "11 Dec 2026, 03:56",
+      "track": "Darling Lorraine",
       "artist_url": "https://www.last.fm/user/sugarsmax/library/music/Paul%20Simon",
-      "track_url": "https://www.last.fm/music/Paul+Simon/_/Insomniac%E2%80%99s+Lullaby",
+      "track_url": "https://www.last.fm/music/Paul+Simon/_/Darling+Lorraine",
       "graduated": true,
       "graduated_date": "2026-04-29T22:22:47.932897-07:00",
-      "album": "Stranger To Stranger"
+      "album": "In the Blue Light"
     },
     "deadmau5, lights": {
       "artist": "deadmau5, Lights",
@@ -6344,11 +6344,11 @@
     "pentatonix": {
       "artist": "Pentatonix",
       "first_discovered": "26 Oct 2026, 00:10",
-      "last_listened": "08 Dec 2026, 23:23",
-      "track": "Thank You",
-      "album": "We Need a Little Christmas",
+      "last_listened": "10 Dec 2026, 09:13",
+      "track": "Light in the Hallway",
+      "album": "Pentatonix (Deluxe Version)",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Pentatonix",
-      "track_url": "https://www.last.fm/music/Pentatonix/_/Thank+You",
+      "track_url": "https://www.last.fm/music/Pentatonix/_/Light+in+the+Hallway",
       "graduated": false
     },
     "merle haggard & the strangers": {
@@ -6514,11 +6514,11 @@
     "audra mae": {
       "artist": "Audra Mae",
       "first_discovered": "25 Oct 2026, 13:33",
-      "last_listened": "08 Dec 2026, 18:19",
-      "track": "Natural Woman",
-      "album": "Natural Woman",
+      "last_listened": "10 Dec 2026, 08:57",
+      "track": "Open Arms",
+      "album": "Love, Audra Mae",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Audra%20Mae",
-      "track_url": "https://www.last.fm/music/Audra+Mae/_/Natural+Woman",
+      "track_url": "https://www.last.fm/music/Audra+Mae/_/Open+Arms",
       "graduated": false
     },
     "p!nk": {
@@ -6786,11 +6786,11 @@
     "daniel barenboim/robert schumann": {
       "artist": "Daniel Barenboim/Robert Schumann",
       "first_discovered": "24 Oct 2026, 11:50",
-      "last_listened": "09 Nov 2026, 01:17",
-      "track": "Faschingsschwank aus Wien, Op. 26 : Schumann: Faschingsschwank aus Wien, Op. 26 - 3. Scherzino",
+      "last_listened": "11 Dec 2026, 00:41",
+      "track": "Kinderszenen, Op. 15 : Schumann: Kinderszenen, Op. 15 - 7. Träumerei",
       "album": "Daniel Barenboim plays Beethoven, Mozart & Schumann",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Daniel%20Barenboim%2FRobert%20Schumann",
-      "track_url": "https://www.last.fm/music/Daniel+Barenboim%2FRobert+Schumann/_/Faschingsschwank+aus+Wien%2C+Op.+26+:+Schumann:+Faschingsschwank+aus+Wien%2C+Op.+26+-+3.+Scherzino",
+      "track_url": "https://www.last.fm/music/Daniel+Barenboim%2FRobert+Schumann/_/Kinderszenen%2C+Op.+15+:+Schumann:+Kinderszenen%2C+Op.+15+-+7.+Tr%C3%A4umerei",
       "graduated": false
     },
     "the white buffalo": {
@@ -6826,9 +6826,9 @@
     "10,000 maniacs": {
       "artist": "10,000 Maniacs",
       "first_discovered": "24 Oct 2026, 10:33",
-      "last_listened": "04 Dec 2026, 22:01",
+      "last_listened": "11 Dec 2026, 00:03",
       "track": "She Moved Through The Fair",
-      "album": "Twice Told Tales",
+      "album": "Live at the Belly Up",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/10%2C000%20Maniacs",
       "track_url": "https://www.last.fm/music/10%2C000+Maniacs/_/She+Moved+Through+The+Fair",
       "graduated": false
@@ -6856,11 +6856,11 @@
     "david crosby": {
       "artist": "David Crosby",
       "first_discovered": "24 Oct 2026, 09:23",
-      "last_listened": "08 Nov 2026, 16:41",
-      "track": "Guinnevere",
-      "album": "CSN",
+      "last_listened": "10 Dec 2026, 23:17",
+      "track": "Willie Jean",
+      "album": "The Preflyte Sessions",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/David%20Crosby",
-      "track_url": "https://www.last.fm/music/David+Crosby/_/Guinnevere",
+      "track_url": "https://www.last.fm/music/David+Crosby/_/Willie+Jean",
       "graduated": false
     },
     "saleem ashkar": {
@@ -7196,11 +7196,11 @@
     "jessie j": {
       "artist": "Jessie J",
       "first_discovered": "23 Oct 2026, 21:04",
-      "last_listened": "09 Dec 2026, 18:43",
-      "track": "Who You Are",
-      "album": "Who You Are (Platinum Edition)",
+      "last_listened": "11 Dec 2026, 01:32",
+      "track": "Silent Night",
+      "album": "This Christmas Day",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Jessie%20J",
-      "track_url": "https://www.last.fm/music/Jessie+J/_/Who+You+Are",
+      "track_url": "https://www.last.fm/music/Jessie+J/_/Silent+Night",
       "graduated": false
     },
     "carly simon & james taylor": {
@@ -7507,11 +7507,11 @@
     "robin schulz": {
       "artist": "Robin Schulz",
       "first_discovered": "23 Oct 2026, 05:23",
-      "last_listened": "23 Oct 2026, 05:23",
-      "track": "Oh Child",
-      "album": "Uncovered",
+      "last_listened": "10 Dec 2026, 23:28",
+      "track": "Intro",
+      "album": "IIII",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Robin%20Schulz",
-      "track_url": "https://www.last.fm/music/Robin+Schulz/_/Oh+Child",
+      "track_url": "https://www.last.fm/music/Robin+Schulz/_/Intro",
       "graduated": false
     },
     "neil young + lukas nelson & promise of the real": {
@@ -7527,11 +7527,11 @@
     "matthew wilder": {
       "artist": "Matthew Wilder",
       "first_discovered": "23 Oct 2026, 04:10",
-      "last_listened": "11 Nov 2026, 23:40",
-      "track": "Rock Pendulum",
-      "album": "Especially On Birthdays",
+      "last_listened": "11 Dec 2026, 04:53",
+      "track": "Break My Stride",
+      "album": "Sexy '80s",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Matthew%20Wilder",
-      "track_url": "https://www.last.fm/music/Matthew+Wilder/_/Rock+Pendulum",
+      "track_url": "https://www.last.fm/music/Matthew+Wilder/_/Break+My+Stride",
       "graduated": false
     },
     "the b‐52s": {
@@ -7908,11 +7908,11 @@
     "holly dunn": {
       "artist": "Holly Dunn",
       "first_discovered": "22 Oct 2026, 06:43",
-      "last_listened": "10 Dec 2026, 01:18",
-      "track": "There Goes My Heart Again",
-      "album": "The Blue Rose of Texas",
+      "last_listened": "10 Dec 2026, 23:19",
+      "track": "Devil Stand Back",
+      "album": "Full Circle",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Holly%20Dunn",
-      "track_url": "https://www.last.fm/music/Holly+Dunn/_/There+Goes+My+Heart+Again",
+      "track_url": "https://www.last.fm/music/Holly+Dunn/_/Devil+Stand+Back",
       "graduated": false
     },
     "jerry reed & the hully girlies": {
@@ -8458,11 +8458,11 @@
     "tracy chapman": {
       "artist": "Tracy Chapman",
       "first_discovered": "28 Oct 2026, 19:07",
-      "last_listened": "08 Dec 2026, 06:43",
-      "track": "Be Careful of My Heart",
-      "album": "Crossroads",
+      "last_listened": "11 Dec 2026, 05:53",
+      "track": "The Rape of the World",
+      "album": "New Beginning",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Tracy%20Chapman",
-      "track_url": "https://www.last.fm/music/Tracy+Chapman/_/Be+Careful+of+My+Heart",
+      "track_url": "https://www.last.fm/music/Tracy+Chapman/_/The+Rape+of+the+World",
       "graduated": false
     },
     "michael martin murphey & steve earle": {
@@ -8728,11 +8728,11 @@
     "brianna harness": {
       "artist": "Brianna Harness",
       "first_discovered": "29 Oct 2026, 04:35",
-      "last_listened": "09 Dec 2026, 18:54",
-      "track": "Living Proof",
-      "album": "This Too Shall Pass",
+      "last_listened": "11 Dec 2026, 02:17",
+      "track": "It Ain't Easy",
+      "album": "Welcome to My Nightmare",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Brianna%20Harness",
-      "track_url": "https://www.last.fm/music/Brianna+Harness/_/Living+Proof",
+      "track_url": "https://www.last.fm/music/Brianna+Harness/_/It+Ain't+Easy",
       "graduated": false
     },
     "poolside & panama": {
@@ -10879,11 +10879,11 @@
     "billy joe shaver & kinky friedman": {
       "artist": "Billy Joe Shaver & Kinky Friedman",
       "first_discovered": "04 Nov 2026, 08:43",
-      "last_listened": "10 Dec 2026, 05:05",
-      "track": "Ride Me Down Easy",
+      "last_listened": "11 Dec 2026, 04:43",
+      "track": "Western Union Wire",
       "album": "Live From Down Under",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Billy%20Joe%20Shaver%20%26%20Kinky%20Friedman",
-      "track_url": "https://www.last.fm/music/Billy+Joe+Shaver+%26+Kinky+Friedman/_/Ride+Me+Down+Easy",
+      "track_url": "https://www.last.fm/music/Billy+Joe+Shaver+%26+Kinky+Friedman/_/Western+Union+Wire",
       "graduated": false
     },
     "jit benjamin/struggle jennings/david ray": {
@@ -10999,11 +10999,11 @@
     "the wood brothers": {
       "artist": "The Wood Brothers",
       "first_discovered": "05 Nov 2026, 23:02",
-      "last_listened": "05 Dec 2026, 22:26",
-      "track": "Someone for Everyone",
-      "album": "Heart is the Hero",
+      "last_listened": "10 Dec 2026, 22:39",
+      "track": "Honey Jar",
+      "album": "Live At The Barn",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Wood%20Brothers",
-      "track_url": "https://www.last.fm/music/The+Wood+Brothers/_/Someone+for+Everyone",
+      "track_url": "https://www.last.fm/music/The+Wood+Brothers/_/Honey+Jar",
       "graduated": false
     },
     "t‐pain feat. boosie badazz": {
@@ -11029,11 +11029,11 @@
     "tori amos": {
       "artist": "Tori Amos",
       "first_discovered": "05 Nov 2026, 22:40",
-      "last_listened": "05 Dec 2026, 14:44",
-      "track": "How Glass Is Made",
-      "album": "Ocean to Ocean",
+      "last_listened": "11 Dec 2026, 02:35",
+      "track": "Strange Little Girl",
+      "album": "Strange Little Girls",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Tori%20Amos",
-      "track_url": "https://www.last.fm/music/Tori+Amos/_/How+Glass+Is+Made",
+      "track_url": "https://www.last.fm/music/Tori+Amos/_/Strange+Little+Girl",
       "graduated": false
     },
     "merle haggard and the strangers": {
@@ -11169,11 +11169,11 @@
     "peter murphy": {
       "artist": "Peter Murphy",
       "first_discovered": "05 Nov 2026, 15:55",
-      "last_listened": "05 Dec 2026, 18:42",
-      "track": "In The Flat Field (live)",
+      "last_listened": "11 Dec 2026, 05:11",
+      "track": "Stigmata Martyr (Live)",
       "album": "Mr. Moonlight Tour - 35 Years of Bauhaus",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Peter%20Murphy",
-      "track_url": "https://www.last.fm/music/Peter+Murphy/_/In+The+Flat+Field+%28live%29",
+      "track_url": "https://www.last.fm/music/Peter+Murphy/_/Stigmata+Martyr+%28Live%29",
       "graduated": false
     },
     "needtobreathe feat. shovels & rope": {
@@ -11609,11 +11609,11 @@
     "the phil collins big band": {
       "artist": "The Phil Collins Big Band",
       "first_discovered": "08 Nov 2026, 23:51",
-      "last_listened": "08 Nov 2026, 23:51",
-      "track": "That's All",
+      "last_listened": "10 Dec 2026, 21:05",
+      "track": "Against All Odds",
       "album": "A Hot Night in Paris",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Phil%20Collins%20Big%20Band",
-      "track_url": "https://www.last.fm/music/The+Phil+Collins+Big+Band/_/That's+All",
+      "track_url": "https://www.last.fm/music/The+Phil+Collins+Big+Band/_/Against+All+Odds",
       "graduated": false
     },
     "rita coolidge": {
@@ -12459,11 +12459,11 @@
     "petit biscuit": {
       "artist": "Petit Biscuit",
       "first_discovered": "10 Nov 2026, 02:22",
-      "last_listened": "10 Nov 2026, 02:22",
-      "track": "Night Trouble",
-      "album": "Night Trouble",
+      "last_listened": "10 Dec 2026, 21:31",
+      "track": "Follow Me",
+      "album": "Presence",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Petit%20Biscuit",
-      "track_url": "https://www.last.fm/music/Petit+Biscuit/_/Night+Trouble",
+      "track_url": "https://www.last.fm/music/Petit+Biscuit/_/Follow+Me",
       "graduated": false
     },
     "lionel hampton": {
@@ -12919,11 +12919,11 @@
     "bob dylan & the band": {
       "artist": "Bob Dylan & The Band",
       "first_discovered": "13 Nov 2026, 13:15",
-      "last_listened": "13 Nov 2026, 13:15",
-      "track": "Apple Suckling Tree",
+      "last_listened": "10 Dec 2026, 23:10",
+      "track": "Clothes Line Saga",
       "album": "The Basement Tapes",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Bob%20Dylan%20%26%20The%20Band",
-      "track_url": "https://www.last.fm/music/Bob+Dylan+%26+The+Band/_/Apple+Suckling+Tree",
+      "track_url": "https://www.last.fm/music/Bob+Dylan+%26+The+Band/_/Clothes+Line+Saga",
       "graduated": false
     },
     "jerro feat. beacon": {
@@ -13819,11 +13819,11 @@
     "jerry lee lewis": {
       "artist": "Jerry Lee Lewis",
       "first_discovered": "16 Nov 2026, 08:58",
-      "last_listened": "28 Nov 2026, 11:30",
-      "track": "Whole Lotta Shakin' Goin' On (Live at Sportshalle Boeblingen, Stuttgart, Germany - April 1981)",
-      "album": "The Survivors",
+      "last_listened": "10 Dec 2026, 23:22",
+      "track": "Whole Lotta Shakin’ Goin’ On",
+      "album": "Beat, Twist & Rock ’n’ Roll",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Jerry%20Lee%20Lewis",
-      "track_url": "https://www.last.fm/music/Jerry+Lee+Lewis/_/Whole+Lotta+Shakin'+Goin'+On+%28Live+at+Sportshalle+Boeblingen%2C+Stuttgart%2C+Germany+-+April+1981%29",
+      "track_url": "https://www.last.fm/music/Jerry+Lee+Lewis/_/Whole+Lotta+Shakin%E2%80%99+Goin%E2%80%99+On",
       "graduated": false
     },
     "sex and the city men's choir": {
@@ -14449,11 +14449,11 @@
     "sammy kaye & his orchestra": {
       "artist": "Sammy Kaye & His Orchestra",
       "first_discovered": "18 Nov 2026, 13:31",
-      "last_listened": "09 Dec 2026, 05:37",
-      "track": "Daddy",
+      "last_listened": "11 Dec 2026, 04:03",
+      "track": "I'll Buy That Dream",
       "album": "Sammy Kaye And Hist Orchestra Play 22 Original Big Band Recordings",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Sammy%20Kaye%20%26%20His%20Orchestra",
-      "track_url": "https://www.last.fm/music/Sammy+Kaye+%26+His+Orchestra/_/Daddy",
+      "track_url": "https://www.last.fm/music/Sammy+Kaye+%26+His+Orchestra/_/I'll+Buy+That+Dream",
       "graduated": false
     },
     "robin schulz feat. nico santos": {
@@ -18279,11 +18279,11 @@
     "pete fountain and his mardi gras strutters": {
       "artist": "Pete Fountain And His Mardi Gras Strutters",
       "first_discovered": "05 Dec 2026, 00:28",
-      "last_listened": "05 Dec 2026, 00:28",
-      "track": "The Second Line",
+      "last_listened": "10 Dec 2026, 23:07",
+      "track": "Marching 'Round The Mountain",
       "album": "Mr. New Orleans",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Pete%20Fountain%20And%20His%20Mardi%20Gras%20Strutters",
-      "track_url": "https://www.last.fm/music/Pete+Fountain+And+His+Mardi+Gras+Strutters/_/The+Second+Line",
+      "track_url": "https://www.last.fm/music/Pete+Fountain+And+His+Mardi+Gras+Strutters/_/Marching+'Round+The+Mountain",
       "graduated": false
     },
     "gerry & the pacemakers": {
@@ -19974,6 +19974,146 @@
       "album": "How Bizarre",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/OMC",
       "track_url": "https://www.last.fm/music/OMC/_/Never+Coming+Back",
+      "graduated": false
+    },
+    "the champs": {
+      "artist": "The Champs",
+      "first_discovered": "11 Dec 2026, 05:36",
+      "last_listened": "11 Dec 2026, 05:36",
+      "track": "Tequila",
+      "album": "The Fabulous Fifties: Back to the Fifties",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Champs",
+      "track_url": "https://www.last.fm/music/The+Champs/_/Tequila",
+      "graduated": false
+    },
+    "louis armstrong/joe king oliver/benny goodman/benny goodman rhythm makers": {
+      "artist": "Louis Armstrong/Joe King Oliver/Benny Goodman/Benny Goodman Rhythm Makers",
+      "first_discovered": "11 Dec 2026, 05:34",
+      "last_listened": "11 Dec 2026, 05:34",
+      "track": "Sugar Foot Stomp",
+      "album": "Benny Goodman and His Rhythm Makers, Vol. 2: Original 1935 Radio Transcriptions",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Louis%20Armstrong%2FJoe%20King%20Oliver%2FBenny%20Goodman%2FBenny%20Goodman%20Rhythm%20Makers",
+      "track_url": "https://www.last.fm/music/Louis+Armstrong%2FJoe+King+Oliver%2FBenny+Goodman%2FBenny+Goodman+Rhythm+Makers/_/Sugar+Foot+Stomp",
+      "graduated": false
+    },
+    "zach bryan feat. bon iver": {
+      "artist": "Zach Bryan feat. Bon Iver",
+      "first_discovered": "11 Dec 2026, 04:46",
+      "last_listened": "11 Dec 2026, 04:46",
+      "track": "Boys Of Faith",
+      "album": "Boys of Faith",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Zach%20Bryan%20feat.%20Bon%20Iver",
+      "track_url": "https://www.last.fm/music/Zach+Bryan+feat.+Bon+Iver/_/Boys+Of+Faith",
+      "graduated": false
+    },
+    "billy joel with ray charles": {
+      "artist": "Billy Joel with Ray Charles",
+      "first_discovered": "11 Dec 2026, 04:40",
+      "last_listened": "11 Dec 2026, 04:40",
+      "track": "Baby Grand",
+      "album": "The Essential Billy Joel",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Billy%20Joel%20with%20Ray%20Charles",
+      "track_url": "https://www.last.fm/music/Billy+Joel+with+Ray+Charles/_/Baby+Grand",
+      "graduated": false
+    },
+    "nick cave & the bad seeds": {
+      "artist": "Nick Cave & the Bad Seeds",
+      "first_discovered": "11 Dec 2026, 02:22",
+      "last_listened": "11 Dec 2026, 02:22",
+      "track": "Papa Won't Leave You, Henry",
+      "album": "Nick Cave and the Bad Seeds - Live at Seaport Blues Festival 1993",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Nick%20Cave%20%26%20the%20Bad%20Seeds",
+      "track_url": "https://www.last.fm/music/Nick+Cave+%26+the+Bad+Seeds/_/Papa+Won't+Leave+You%2C+Henry",
+      "graduated": false
+    },
+    "metallica & san francisco symphony": {
+      "artist": "Metallica & San Francisco Symphony",
+      "first_discovered": "11 Dec 2026, 01:12",
+      "last_listened": "11 Dec 2026, 01:12",
+      "track": "Moth Into Flame (Live)",
+      "album": "For Whom The Bell Tolls",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Metallica%20%26%20San%20Francisco%20Symphony",
+      "track_url": "https://www.last.fm/music/Metallica+%26+San+Francisco+Symphony/_/Moth+Into+Flame+%28Live%29",
+      "graduated": false
+    },
+    "caroline jones & matthew ramsey": {
+      "artist": "Caroline Jones & Matthew Ramsey",
+      "first_discovered": "11 Dec 2026, 00:11",
+      "last_listened": "11 Dec 2026, 00:11",
+      "track": "So Many Skies",
+      "album": "Antipodes",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Caroline%20Jones%20%26%20Matthew%20Ramsey",
+      "track_url": "https://www.last.fm/music/Caroline+Jones+%26+Matthew+Ramsey/_/So+Many+Skies",
+      "graduated": false
+    },
+    "florida georgia line featuring backstreet boys": {
+      "artist": "Florida Georgia Line featuring Backstreet Boys",
+      "first_discovered": "10 Dec 2026, 23:55",
+      "last_listened": "10 Dec 2026, 23:55",
+      "track": "God, Your Mama and Me",
+      "album": "Dig Your Roots",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Florida%20Georgia%20Line%20featuring%20Backstreet%20Boys",
+      "track_url": "https://www.last.fm/music/Florida+Georgia+Line+featuring+Backstreet+Boys/_/God%2C+Your+Mama+and+Me",
+      "graduated": false
+    },
+    "buddy clark": {
+      "artist": "Buddy Clark",
+      "first_discovered": "10 Dec 2026, 23:42",
+      "last_listened": "10 Dec 2026, 23:42",
+      "track": "Peg o' My Heart",
+      "album": "The Big Band Era (Vol III)",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Buddy%20Clark",
+      "track_url": "https://www.last.fm/music/Buddy+Clark/_/Peg+o'+My+Heart",
+      "graduated": false
+    },
+    "elvis presley and the jordanaires": {
+      "artist": "Elvis Presley and the Jordanaires",
+      "first_discovered": "10 Dec 2026, 22:43",
+      "last_listened": "10 Dec 2026, 22:43",
+      "track": "Are You Lonesome Tonight",
+      "album": "Lifetime of Romance: Some Enchanted Evening",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Elvis%20Presley%20and%20the%20Jordanaires",
+      "track_url": "https://www.last.fm/music/Elvis+Presley+and+the+Jordanaires/_/Are+You+Lonesome+Tonight",
+      "graduated": false
+    },
+    "kate smith": {
+      "artist": "Kate Smith",
+      "first_discovered": "10 Dec 2026, 22:35",
+      "last_listened": "10 Dec 2026, 22:35",
+      "track": "Oklahoma",
+      "album": "Long Ago and Far Away (Disc 4)",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Kate%20Smith",
+      "track_url": "https://www.last.fm/music/Kate+Smith/_/Oklahoma",
+      "graduated": false
+    },
+    "steve kocherhans": {
+      "artist": "Steve Kocherhans",
+      "first_discovered": "10 Dec 2026, 22:07",
+      "last_listened": "10 Dec 2026, 22:07",
+      "track": "09 When September Ends",
+      "album": "Art of the Jazz Ballad",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Steve%20Kocherhans",
+      "track_url": "https://www.last.fm/music/Steve+Kocherhans/_/09+When+September+Ends",
+      "graduated": false
+    },
+    "the impalas": {
+      "artist": "The Impalas",
+      "first_discovered": "10 Dec 2026, 21:58",
+      "last_listened": "10 Dec 2026, 21:58",
+      "track": "Sorry (I Ran All the Way Home)",
+      "album": "The Fabulous Fifties: Back to the Fifties",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Impalas",
+      "track_url": "https://www.last.fm/music/The+Impalas/_/Sorry+%28I+Ran+All+the+Way+Home%29",
+      "graduated": false
+    },
+    "first class": {
+      "artist": "First Class",
+      "first_discovered": "10 Dec 2026, 21:49",
+      "last_listened": "10 Dec 2026, 21:49",
+      "track": "Beach Baby",
+      "album": "AM Gold: 1974",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/First%20Class",
+      "track_url": "https://www.last.fm/music/First+Class/_/Beach+Baby",
       "graduated": false
     }
   }
