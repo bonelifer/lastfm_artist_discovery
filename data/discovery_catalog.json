@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T05:20:23.149309-08:00",
+    "last_updated": "2026-12-17T00:15:44.645556-08:00",
     "username": "bonelifer",
-    "total_discoveries": 2121,
-    "total_graduated": 76
+    "total_discoveries": 2130,
+    "total_graduated": 78
   },
   "catalog": {
     "rjd2, supastition": {
@@ -387,13 +387,13 @@
     "the police": {
       "artist": "The Police",
       "first_discovered": "25 Feb 2026, 12:40",
-      "last_listened": "18 Nov 2026, 14:34",
-      "track": "Tea in the Sahara",
+      "last_listened": "16 Dec 2026, 21:31",
+      "track": "Every Little Thing She Does Is Magic",
       "artist_url": "https://www.last.fm/user/sugarsmax/library/music/The%20Police",
-      "track_url": "https://www.last.fm/music/The+Police/_/Tea+in+the+Sahara",
+      "track_url": "https://www.last.fm/music/The+Police/_/Every+Little+Thing+She+Does+Is+Magic",
       "graduated": true,
       "graduated_date": "2026-02-26T20:03:59.474031-08:00",
-      "album": "Greatest Hits"
+      "album": "Ghost In The Machine"
     },
     "kyuss": {
       "artist": "Kyuss",
@@ -6304,11 +6304,11 @@
     "weezer (deluxe red album)": {
       "artist": "Weezer (Deluxe Red Album)",
       "first_discovered": "26 Oct 2026, 01:25",
-      "last_listened": "03 Dec 2026, 04:32",
-      "track": "Pork And Beans",
+      "last_listened": "16 Dec 2026, 14:02",
+      "track": "Cold Dark World",
       "album": "Weezer (Red Album)",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Weezer%20%28Deluxe%20Red%20Album%29",
-      "track_url": "https://www.last.fm/music/Weezer+%28Deluxe+Red+Album%29/_/Pork+And+Beans",
+      "track_url": "https://www.last.fm/music/Weezer+%28Deluxe+Red+Album%29/_/Cold+Dark+World",
       "graduated": false
     },
     "wiener philharmoniker/leonard bernstein/ludwig van beethoven": {
@@ -6344,11 +6344,11 @@
     "pentatonix": {
       "artist": "Pentatonix",
       "first_discovered": "26 Oct 2026, 00:10",
-      "last_listened": "10 Dec 2026, 09:13",
-      "track": "Light in the Hallway",
-      "album": "Pentatonix (Deluxe Version)",
+      "last_listened": "16 Dec 2026, 22:05",
+      "track": "I Just Called to Say I Love You",
+      "album": "Evergreen",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Pentatonix",
-      "track_url": "https://www.last.fm/music/Pentatonix/_/Light+in+the+Hallway",
+      "track_url": "https://www.last.fm/music/Pentatonix/_/I+Just+Called+to+Say+I+Love+You",
       "graduated": false
     },
     "merle haggard & the strangers": {
@@ -6404,21 +6404,21 @@
     "roger williams": {
       "artist": "Roger Williams",
       "first_discovered": "25 Oct 2026, 22:43",
-      "last_listened": "04 Dec 2026, 13:26",
-      "track": "It's Impossible",
+      "last_listened": "16 Dec 2026, 22:09",
+      "track": "All i ask of You",
       "album": "The Piano Men - Disc 2 - The Roger Williams Way",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Roger%20Williams",
-      "track_url": "https://www.last.fm/music/Roger+Williams/_/It's+Impossible",
+      "track_url": "https://www.last.fm/music/Roger+Williams/_/All+i+ask+of+You",
       "graduated": false
     },
     "andrew lloyd webber": {
       "artist": "Andrew Lloyd Webber",
       "first_discovered": "25 Oct 2026, 22:34",
-      "last_listened": "29 Oct 2026, 16:36",
-      "track": "Peron's Latest Flame",
+      "last_listened": "16 Dec 2026, 23:58",
+      "track": "High Flying, Adored",
       "album": "Evita: The Complete Motion Picture Music Soundtrack",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Andrew%20Lloyd%20Webber",
-      "track_url": "https://www.last.fm/music/Andrew+Lloyd+Webber/_/Peron's+Latest+Flame",
+      "track_url": "https://www.last.fm/music/Andrew+Lloyd+Webber/_/High+Flying%2C+Adored",
       "graduated": false
     },
     "the edgar winter group": {
@@ -6434,11 +6434,11 @@
     "struggle jennings": {
       "artist": "Struggle Jennings",
       "first_discovered": "25 Oct 2026, 22:10",
-      "last_listened": "10 Dec 2026, 01:46",
-      "track": "Have You Ever Seen the Rain",
-      "album": "Have You Ever Seen the Rain",
+      "last_listened": "16 Dec 2026, 23:29",
+      "track": "Bury Myself",
+      "album": "Bury Myself",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Struggle%20Jennings",
-      "track_url": "https://www.last.fm/music/Struggle+Jennings/_/Have+You+Ever+Seen+the+Rain",
+      "track_url": "https://www.last.fm/music/Struggle+Jennings/_/Bury+Myself",
       "graduated": false
     },
     "chet atkins & jerry reed": {
@@ -6625,11 +6625,11 @@
     "the lumineers": {
       "artist": "The Lumineers",
       "first_discovered": "25 Oct 2026, 07:08",
-      "last_listened": "25 Nov 2026, 01:31",
-      "track": "Ophelia",
+      "last_listened": "16 Dec 2026, 22:26",
+      "track": "My Eyes",
       "album": "Cleopatra",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Lumineers",
-      "track_url": "https://www.last.fm/music/The+Lumineers/_/Ophelia",
+      "track_url": "https://www.last.fm/music/The+Lumineers/_/My+Eyes",
       "graduated": false
     },
     "janet": {
@@ -6927,11 +6927,11 @@
     "guy lombardo": {
       "artist": "Guy Lombardo",
       "first_discovered": "24 Oct 2026, 06:24",
-      "last_listened": "24 Oct 2026, 06:24",
-      "track": "Rudolph the Red-Nosed Reindeer",
+      "last_listened": "16 Dec 2026, 19:27",
+      "track": "O Holy Night",
       "album": "Guy Lombardo & The Mills Brothers Christmas",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Guy%20Lombardo",
-      "track_url": "https://www.last.fm/music/Guy+Lombardo/_/Rudolph+the+Red-Nosed+Reindeer",
+      "track_url": "https://www.last.fm/music/Guy+Lombardo/_/O+Holy+Night",
       "graduated": false
     },
     "alanis morissette": {
@@ -7278,11 +7278,11 @@
     "todd snider": {
       "artist": "Todd Snider",
       "first_discovered": "23 Oct 2026, 20:18",
-      "last_listened": "08 Dec 2026, 03:36",
-      "track": "[John Prine]",
+      "last_listened": "12 Dec 2026, 08:54",
+      "track": "[East Nashville]",
       "album": "Live: Return of the Storyteller",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Todd%20Snider",
-      "track_url": "https://www.last.fm/music/Todd+Snider/_/%5BJohn+Prine%5D",
+      "track_url": "https://www.last.fm/music/Todd+Snider/_/%5BEast+Nashville%5D",
       "graduated": true,
       "graduated_date": "2026-12-13T07:47:42.937388-08:00"
     },
@@ -7915,7 +7915,8 @@
       "album": "Cornerstone",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Holly%20Dunn",
       "track_url": "https://www.last.fm/music/Holly+Dunn/_/Only+When+I+Love",
-      "graduated": false
+      "graduated": true,
+      "graduated_date": "2026-12-17T00:15:44.643949-08:00"
     },
     "jerry reed & the hully girlies": {
       "artist": "Jerry Reed & the Hully Girlies",
@@ -11612,11 +11613,11 @@
     "the phil collins big band": {
       "artist": "The Phil Collins Big Band",
       "first_discovered": "08 Nov 2026, 23:51",
-      "last_listened": "10 Dec 2026, 21:05",
-      "track": "Against All Odds",
+      "last_listened": "16 Dec 2026, 19:33",
+      "track": "Invisible Touch",
       "album": "A Hot Night in Paris",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Phil%20Collins%20Big%20Band",
-      "track_url": "https://www.last.fm/music/The+Phil+Collins+Big+Band/_/Against+All+Odds",
+      "track_url": "https://www.last.fm/music/The+Phil+Collins+Big+Band/_/Invisible+Touch",
       "graduated": false
     },
     "rita coolidge": {
@@ -12102,11 +12103,11 @@
     "bob marley & the wailers & chineke! orchestra": {
       "artist": "Bob Marley & The Wailers & Chineke! Orchestra",
       "first_discovered": "09 Nov 2026, 22:56",
-      "last_listened": "12 Dec 2026, 21:13",
-      "track": "Turn Your Lights Down Low",
+      "last_listened": "16 Dec 2026, 22:32",
+      "track": "I Shot the Sheriff",
       "album": "Bob Marley & The Chineke! Orchestra",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Bob%20Marley%20%26%20The%20Wailers%20%26%20Chineke%21%20Orchestra",
-      "track_url": "https://www.last.fm/music/Bob+Marley+%26+The+Wailers+%26+Chineke%21+Orchestra/_/Turn+Your+Lights+Down+Low",
+      "track_url": "https://www.last.fm/music/Bob+Marley+%26+The+Wailers+%26+Chineke%21+Orchestra/_/I+Shot+the+Sheriff",
       "graduated": false
     },
     "the wailin’ jennys": {
@@ -12867,7 +12868,8 @@
       "album": "Live in London",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/John%20Kay%20%26%20Steppenwolf",
       "track_url": "https://www.last.fm/music/John+Kay+%26+Steppenwolf/_/Born+to+Be+Wild",
-      "graduated": false
+      "graduated": true,
+      "graduated_date": "2026-12-17T00:15:44.643989-08:00"
     },
     "alison krauss": {
       "artist": "Alison Krauss",
@@ -17802,11 +17804,11 @@
     "ludwig van beethoven": {
       "artist": "Ludwig van Beethoven",
       "first_discovered": "29 Nov 2026, 06:39",
-      "last_listened": "12 Dec 2026, 07:29",
-      "track": "Violin Sonata No. 1 in D major, Op. 12 No. 1: III. Rondo. Allegro",
-      "album": "The Violin Sonatas",
+      "last_listened": "16 Dec 2026, 20:10",
+      "track": "Symphony No 4 in B flat, Op 60: IV. Allegro ma non troppo",
+      "album": "Beethoven: Symphony No. 4",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Ludwig%20van%20Beethoven",
-      "track_url": "https://www.last.fm/music/Ludwig+van+Beethoven/_/Violin+Sonata+No.+1+in+D+major%2C+Op.+12+No.+1:+III.+Rondo.+Allegro",
+      "track_url": "https://www.last.fm/music/Ludwig+van+Beethoven/_/Symphony+No+4+in+B+flat%2C+Op+60:+IV.+Allegro+ma+non+troppo",
       "graduated": false
     },
     "ashlyn madden": {
@@ -18722,11 +18724,11 @@
     "the white buffalo feat. shooter jennings": {
       "artist": "The White Buffalo feat. Shooter Jennings",
       "first_discovered": "05 Dec 2026, 14:38",
-      "last_listened": "05 Dec 2026, 14:38",
-      "track": "Widow’s Walk [acoustic]",
+      "last_listened": "16 Dec 2026, 22:55",
+      "track": "I Don’t Know a Thing About Love [acoustic]",
       "album": "On the Widow’s Walk (Deluxe)",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20White%20Buffalo%20feat.%20Shooter%20Jennings",
-      "track_url": "https://www.last.fm/music/The+White+Buffalo+feat.+Shooter+Jennings/_/Widow%E2%80%99s+Walk+%5Bacoustic%5D",
+      "track_url": "https://www.last.fm/music/The+White+Buffalo+feat.+Shooter+Jennings/_/I+Don%E2%80%99t+Know+a+Thing+About+Love+%5Bacoustic%5D",
       "graduated": false
     },
     "nellie wilson and the hellbound": {
@@ -19242,11 +19244,11 @@
     "black hawk": {
       "artist": "Black Hawk",
       "first_discovered": "06 Dec 2026, 04:54",
-      "last_listened": "06 Dec 2026, 04:54",
-      "track": "King Of The World",
-      "album": "Strong Enough",
+      "last_listened": "16 Dec 2026, 13:47",
+      "track": "Big Guitar",
+      "album": "Black Hawk 2 - Strong Enough",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Black%20Hawk",
-      "track_url": "https://www.last.fm/music/Black+Hawk/_/King+Of+The+World",
+      "track_url": "https://www.last.fm/music/Black+Hawk/_/Big+Guitar",
       "graduated": false
     },
     "sheryl crow feat. brandi carlile, eric clapton & sting": {
@@ -21147,6 +21149,96 @@
       "album": "Sundown",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Gordon%20Lightfoot",
       "track_url": "https://www.last.fm/music/Gordon+Lightfoot/_/Sundown",
+      "graduated": false
+    },
+    "chris webby feat. jelly roll": {
+      "artist": "Chris Webby feat. Jelly Roll",
+      "first_discovered": "16 Dec 2026, 23:33",
+      "last_listened": "16 Dec 2026, 23:33",
+      "track": "They Don't Know",
+      "album": "Wednesday After Next",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Chris%20Webby%20feat.%20Jelly%20Roll",
+      "track_url": "https://www.last.fm/music/Chris+Webby+feat.+Jelly+Roll/_/They+Don't+Know",
+      "graduated": false
+    },
+    "pentatonix feat. shreya ghoshal": {
+      "artist": "Pentatonix feat. Shreya Ghoshal",
+      "first_discovered": "16 Dec 2026, 21:15",
+      "last_listened": "16 Dec 2026, 21:15",
+      "track": "Invincible",
+      "album": "Holidays Around the World",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Pentatonix%20feat.%20Shreya%20Ghoshal",
+      "track_url": "https://www.last.fm/music/Pentatonix+feat.+Shreya+Ghoshal/_/Invincible",
+      "graduated": false
+    },
+    "edda moser/hanna schwarz/rené kollo/kurt moll/bernard bartelink/royal concertgebouw orchestra/leonard bernstein/netherlands broadcasting foundation chorus, hilversum/ludwig van beethoven": {
+      "artist": "Edda Moser/Hanna Schwarz/René Kollo/Kurt Moll/Bernard Bartelink/Royal Concertgebouw Orchestra/Leonard Bernstein/Netherlands Broadcasting Foundation Chorus, Hilversum/Ludwig van Beethoven",
+      "first_discovered": "16 Dec 2026, 21:12",
+      "last_listened": "16 Dec 2026, 21:12",
+      "track": "Missa solemnis, Op. 123 : Beethoven: Missa solemnis, Op. 123 - V. Agnus Dei: b. Dona nobis pacem (Live)",
+      "album": "Bernstein: Barber – Beethoven",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Edda%20Moser%2FHanna%20Schwarz%2FRen%C3%A9%20Kollo%2FKurt%20Moll%2FBernard%20Bartelink%2FRoyal%20Concertgebouw%20Orchestra%2FLeonard%20Bernstein%2FNetherlands%20Broadcasting%20Foundation%20Chorus%2C%20Hilversum%2FLudwig%20van%20Beethoven",
+      "track_url": "https://www.last.fm/music/Edda+Moser%2FHanna+Schwarz%2FRen%C3%A9+Kollo%2FKurt+Moll%2FBernard+Bartelink%2FRoyal+Concertgebouw+Orchestra%2FLeonard+Bernstein%2FNetherlands+Broadcasting+Foundation+Chorus%2C+Hilversum%2FLudwig+van+Beethoven/_/Missa+solemnis%2C+Op.+123+:+Beethoven:+Missa+solemnis%2C+Op.+123+-+V.+Agnus+Dei:+b.+Dona+nobis+pacem+%28Live%29",
+      "graduated": false
+    },
+    "pitbull & lenier": {
+      "artist": "Pitbull & Lenier",
+      "first_discovered": "16 Dec 2026, 19:41",
+      "last_listened": "16 Dec 2026, 19:41",
+      "track": "Cantaré",
+      "album": "Libertad 548",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Pitbull%20%26%20Lenier",
+      "track_url": "https://www.last.fm/music/Pitbull+%26+Lenier/_/Cantar%C3%A9",
+      "graduated": false
+    },
+    "home free feat. jeffrey east": {
+      "artist": "Home Free feat. Jeffrey East",
+      "first_discovered": "16 Dec 2026, 19:20",
+      "last_listened": "16 Dec 2026, 19:20",
+      "track": "People",
+      "album": "Land of the Free",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Home%20Free%20feat.%20Jeffrey%20East",
+      "track_url": "https://www.last.fm/music/Home+Free+feat.+Jeffrey+East/_/People",
+      "graduated": false
+    },
+    "michael bublé feat. chris botti": {
+      "artist": "Michael Bublé Feat. Chris Botti",
+      "first_discovered": "16 Dec 2026, 13:51",
+      "last_listened": "16 Dec 2026, 13:51",
+      "track": "Song For You",
+      "album": "It’s Time",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Michael%20Bubl%C3%A9%20Feat.%20Chris%20Botti",
+      "track_url": "https://www.last.fm/music/Michael+Bubl%C3%A9+Feat.+Chris+Botti/_/Song+For+You",
+      "graduated": false
+    },
+    "tapani rinne & teho majamäki": {
+      "artist": "Tapani Rinne & Teho Majamäki",
+      "first_discovered": "16 Dec 2026, 13:41",
+      "last_listened": "16 Dec 2026, 13:41",
+      "track": "Kivistö",
+      "album": "Under the Ground",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Tapani%20Rinne%20%26%20Teho%20Majam%C3%A4ki",
+      "track_url": "https://www.last.fm/music/Tapani+Rinne+%26+Teho+Majam%C3%A4ki/_/Kivist%C3%B6",
+      "graduated": false
+    },
+    "b. j. thomas": {
+      "artist": "B. J. Thomas",
+      "first_discovered": "16 Dec 2026, 13:35",
+      "last_listened": "16 Dec 2026, 13:35",
+      "track": "(Hey Won't You Play) Another Somebody Done Somebody Wrong Song [Moman & Butler 1974]",
+      "album": "AM Gold - 1975",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/B.%20J.%20Thomas",
+      "track_url": "https://www.last.fm/music/B.+J.+Thomas/_/%28Hey+Won't+You+Play%29+Another+Somebody+Done+Somebody+Wrong+Song+%5BMoman+%26+Butler+1974%5D",
+      "graduated": false
+    },
+    "taylor swift feat. shawn mendes": {
+      "artist": "Taylor Swift feat. Shawn Mendes",
+      "first_discovered": "16 Dec 2026, 13:29",
+      "last_listened": "16 Dec 2026, 13:29",
+      "track": "Lover (Remix)",
+      "album": "Lover (Remix)",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Taylor%20Swift%20feat.%20Shawn%20Mendes",
+      "track_url": "https://www.last.fm/music/Taylor+Swift+feat.+Shawn+Mendes/_/Lover+%28Remix%29",
       "graduated": false
     }
   }
