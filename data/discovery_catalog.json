@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T23:56:03.416177-08:00",
+    "last_updated": "2026-12-18T23:39:33.980477-08:00",
     "username": "bonelifer",
-    "total_discoveries": 2152,
-    "total_graduated": 79
+    "total_discoveries": 2165,
+    "total_graduated": 80
   },
   "catalog": {
     "rjd2, supastition": {
@@ -1010,12 +1010,12 @@
     "cutting crew": {
       "artist": "Cutting Crew",
       "first_discovered": "06 Mar 2026, 15:49",
-      "last_listened": "16 Nov 2026, 08:53",
+      "last_listened": "18 Dec 2026, 02:31",
       "track": "(I Just) Died in Your Arms",
       "artist_url": "https://www.last.fm/user/sugarsmax/library/music/Cutting%20Crew",
       "track_url": "https://www.last.fm/music/Cutting+Crew/_/%28I+Just%29+Died+in+Your+Arms",
       "graduated": false,
-      "album": "Pure 80's Love: The #1 Hits"
+      "album": "Classic Cuts Presents: 80s Night: The Ultimate DJ Collection: B to D"
     },
     "eurythmics, annie lennox, dave stewart": {
       "artist": "Eurythmics, Annie Lennox, Dave Stewart",
@@ -1706,12 +1706,12 @@
     "matthew sweet": {
       "artist": "Matthew Sweet",
       "first_discovered": "09 Apr 2026, 09:40",
-      "last_listened": "16 Dec 2026, 04:16",
-      "track": "Circle",
+      "last_listened": "17 Dec 2026, 00:25",
+      "track": "Someone to Pull the Trigger",
       "artist_url": "https://www.last.fm/user/sugarsmax/library/music/Matthew%20Sweet",
-      "track_url": "https://www.last.fm/music/Matthew+Sweet/_/Circle",
+      "track_url": "https://www.last.fm/music/Matthew+Sweet/_/Someone+to+Pull+the+Trigger",
       "graduated": true,
-      "album": "Tomorrow Forever",
+      "album": "Time Capsule: The Best of Matthew Sweet 1990-2000",
       "graduated_date": "2026-12-17T23:56:03.414696-08:00"
     },
     "olga scheps, erik satie": {
@@ -6345,11 +6345,11 @@
     "pentatonix": {
       "artist": "Pentatonix",
       "first_discovered": "26 Oct 2026, 00:10",
-      "last_listened": "16 Dec 2026, 22:05",
-      "track": "I Just Called to Say I Love You",
+      "last_listened": "18 Dec 2026, 23:13",
+      "track": "The Prayer",
       "album": "Evergreen",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Pentatonix",
-      "track_url": "https://www.last.fm/music/Pentatonix/_/I+Just+Called+to+Say+I+Love+You",
+      "track_url": "https://www.last.fm/music/Pentatonix/_/The+Prayer",
       "graduated": false
     },
     "merle haggard & the strangers": {
@@ -6435,11 +6435,11 @@
     "struggle jennings": {
       "artist": "Struggle Jennings",
       "first_discovered": "25 Oct 2026, 22:10",
-      "last_listened": "16 Dec 2026, 23:29",
-      "track": "Bury Myself",
-      "album": "Bury Myself",
+      "last_listened": "18 Dec 2026, 21:16",
+      "track": "Savior",
+      "album": "Savior",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Struggle%20Jennings",
-      "track_url": "https://www.last.fm/music/Struggle+Jennings/_/Bury+Myself",
+      "track_url": "https://www.last.fm/music/Struggle+Jennings/_/Savior",
       "graduated": false
     },
     "chet atkins & jerry reed": {
@@ -6565,11 +6565,11 @@
     "nonpoint": {
       "artist": "Nonpoint",
       "first_discovered": "25 Oct 2026, 08:59",
-      "last_listened": "03 Dec 2026, 03:21",
-      "track": "Endure (Live)",
+      "last_listened": "14 Dec 2026, 09:00",
+      "track": "Alive And Kicking (Live)",
       "album": "2017 Taste of Madison Live",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Nonpoint",
-      "track_url": "https://www.last.fm/music/Nonpoint/_/Endure+%28Live%29",
+      "track_url": "https://www.last.fm/music/Nonpoint/_/Alive+And+Kicking+%28Live%29",
       "graduated": true,
       "graduated_date": "2026-12-14T09:06:35.153471-08:00"
     },
@@ -7355,7 +7355,8 @@
       "album": "Janis: Little Girl Blue (Original Motion Picture Soundtrack)",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Janis%20Joplin",
       "track_url": "https://www.last.fm/music/Janis+Joplin/_/Little+Girl+Blue",
-      "graduated": false
+      "graduated": true,
+      "graduated_date": "2026-12-18T23:39:33.978887-08:00"
     },
     "swing and sway with sammy kaye": {
       "artist": "Swing and Sway with Sammy Kaye",
@@ -7430,11 +7431,11 @@
     "reckless kelly": {
       "artist": "Reckless Kelly",
       "first_discovered": "23 Oct 2026, 07:11",
-      "last_listened": "16 Dec 2026, 03:51",
-      "track": "American Girls",
+      "last_listened": "18 Dec 2026, 01:28",
+      "track": "Thinkin' 'Bout You All Night",
       "album": "American Jackpot / American Girls",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Reckless%20Kelly",
-      "track_url": "https://www.last.fm/music/Reckless+Kelly/_/American+Girls",
+      "track_url": "https://www.last.fm/music/Reckless+Kelly/_/Thinkin'+'Bout+You+All+Night",
       "graduated": false
     },
     "needtobreathe": {
@@ -7710,11 +7711,11 @@
     "audra mae and the almighty sound": {
       "artist": "Audra Mae And The Almighty Sound",
       "first_discovered": "22 Oct 2026, 21:03",
-      "last_listened": "18 Nov 2026, 18:08",
-      "track": "My Friend The Devil",
+      "last_listened": "18 Dec 2026, 00:38",
+      "track": "I'm A Diamond",
       "album": "Audra Mae And The Almighty Sound",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Audra%20Mae%20And%20The%20Almighty%20Sound",
-      "track_url": "https://www.last.fm/music/Audra+Mae+And+The+Almighty+Sound/_/My+Friend+The+Devil",
+      "track_url": "https://www.last.fm/music/Audra+Mae+And+The+Almighty+Sound/_/I'm+A+Diamond",
       "graduated": false
     },
     "pyotr ilyich tchaikovsky": {
@@ -7891,11 +7892,11 @@
     "paula cole band": {
       "artist": "Paula Cole Band",
       "first_discovered": "22 Oct 2026, 07:00",
-      "last_listened": "22 Oct 2026, 07:00",
-      "track": "Amen",
+      "last_listened": "18 Dec 2026, 01:00",
+      "track": "Postcards From East Oceanside",
       "album": "Greatest Hits: Postcards from East Oceanside",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Paula%20Cole%20Band",
-      "track_url": "https://www.last.fm/music/Paula+Cole+Band/_/Amen",
+      "track_url": "https://www.last.fm/music/Paula+Cole+Band/_/Postcards+From+East+Oceanside",
       "graduated": false
     },
     "krokus": {
@@ -7942,11 +7943,11 @@
     "the weeknd": {
       "artist": "The Weeknd",
       "first_discovered": "22 Oct 2026, 06:00",
-      "last_listened": "13 Dec 2026, 20:14",
-      "track": "Nothing Without You",
-      "album": "Starboy",
+      "last_listened": "18 Dec 2026, 22:26",
+      "track": "Outro (Live)",
+      "album": "Live at SoFi Stadium",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Weeknd",
-      "track_url": "https://www.last.fm/music/The+Weeknd/_/Nothing+Without+You",
+      "track_url": "https://www.last.fm/music/The+Weeknd/_/Outro+%28Live%29",
       "graduated": false
     },
     "alabama, the lowery brothers of montgomery, alabama": {
@@ -8392,11 +8393,11 @@
     "josh groban": {
       "artist": "Josh Groban",
       "first_discovered": "28 Oct 2026, 22:17",
-      "last_listened": "13 Dec 2026, 05:09",
-      "track": "Mi Mancherai (Il Postino)",
-      "album": "Closer",
+      "last_listened": "18 Dec 2026, 03:52",
+      "track": "Você Existe em Mim",
+      "album": "Illuminations",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Josh%20Groban",
-      "track_url": "https://www.last.fm/music/Josh+Groban/_/Mi+Mancherai+%28Il+Postino%29",
+      "track_url": "https://www.last.fm/music/Josh+Groban/_/Voc%C3%AA+Existe+em+Mim",
       "graduated": false
     },
     "dolly parton & lorrie morgan": {
@@ -8723,11 +8724,11 @@
     "steve perry": {
       "artist": "Steve Perry",
       "first_discovered": "29 Oct 2026, 04:47",
-      "last_listened": "17 Dec 2026, 04:37",
-      "track": "Call On Me",
-      "album": "Traces",
+      "last_listened": "18 Dec 2026, 04:42",
+      "track": "I’ll Be Home For Christmas",
+      "album": "The Season (Deluxe Edition)",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Steve%20Perry",
-      "track_url": "https://www.last.fm/music/Steve+Perry/_/Call+On+Me",
+      "track_url": "https://www.last.fm/music/Steve+Perry/_/I%E2%80%99ll+Be+Home+For+Christmas",
       "graduated": false
     },
     "brianna harness": {
@@ -10974,11 +10975,11 @@
     "henry mancini": {
       "artist": "Henry Mancini",
       "first_discovered": "05 Nov 2026, 23:45",
-      "last_listened": "14 Dec 2026, 08:40",
-      "track": "I'm Always Chasing Rainbows",
+      "last_listened": "18 Dec 2026, 04:39",
+      "track": "Dear Heart",
       "album": "The Piano Men - Disc 1 - The Magic Of Mancini",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Henry%20Mancini",
-      "track_url": "https://www.last.fm/music/Henry+Mancini/_/I'm+Always+Chasing+Rainbows",
+      "track_url": "https://www.last.fm/music/Henry+Mancini/_/Dear+Heart",
       "graduated": false
     },
     "justin moore feat. david lee murphy": {
@@ -11264,11 +11265,11 @@
     "bob dylan and the band": {
       "artist": "Bob Dylan and The Band",
       "first_discovered": "05 Nov 2026, 02:57",
-      "last_listened": "04 Dec 2026, 10:18",
-      "track": "I’m in the Mood",
+      "last_listened": "18 Dec 2026, 20:59",
+      "track": "See You Later Allen Ginsberg (Take 2)",
       "album": "The Bootleg Series, Vol. 11: The Basement Tapes Complete",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Bob%20Dylan%20and%20The%20Band",
-      "track_url": "https://www.last.fm/music/Bob+Dylan+and+The+Band/_/I%E2%80%99m+in+the+Mood",
+      "track_url": "https://www.last.fm/music/Bob+Dylan+and+The+Band/_/See+You+Later+Allen+Ginsberg+%28Take+2%29",
       "graduated": false
     },
     "the lovin’ spoonful": {
@@ -11434,11 +11435,11 @@
     "natalie merchant": {
       "artist": "Natalie Merchant",
       "first_discovered": "07 Nov 2026, 23:09",
-      "last_listened": "12 Dec 2026, 02:53",
-      "track": "Ophelia",
+      "last_listened": "18 Dec 2026, 03:57",
+      "track": "My Skin",
       "album": "Butterfly",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Natalie%20Merchant",
-      "track_url": "https://www.last.fm/music/Natalie+Merchant/_/Ophelia",
+      "track_url": "https://www.last.fm/music/Natalie+Merchant/_/My+Skin",
       "graduated": false
     },
     "lester flatt & earl scruggs & the foggy mountain boys": {
@@ -12784,11 +12785,11 @@
     "tom petty": {
       "artist": "Tom Petty",
       "first_discovered": "12 Nov 2026, 02:09",
-      "last_listened": "12 Nov 2026, 02:09",
-      "track": "Runnin' Down A Dream",
-      "album": "Greatest Hits",
+      "last_listened": "18 Dec 2026, 21:57",
+      "track": "You Don't Know How It Feels",
+      "album": "Wildflowers",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Tom%20Petty",
-      "track_url": "https://www.last.fm/music/Tom+Petty/_/Runnin'+Down+A+Dream",
+      "track_url": "https://www.last.fm/music/Tom+Petty/_/You+Don't+Know+How+It+Feels",
       "graduated": false
     },
     "wild cherry": {
@@ -15065,11 +15066,11 @@
     "chris malinchak": {
       "artist": "Chris Malinchak",
       "first_discovered": "20 Nov 2026, 12:41",
-      "last_listened": "20 Nov 2026, 12:41",
-      "track": "So Good to Me (Radio Edit)",
-      "album": "So good to me (radio edit)",
+      "last_listened": "18 Dec 2026, 21:42",
+      "track": "Hope",
+      "album": "Hope",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Chris%20Malinchak",
-      "track_url": "https://www.last.fm/music/Chris+Malinchak/_/So+Good+to+Me+%28Radio+Edit%29",
+      "track_url": "https://www.last.fm/music/Chris+Malinchak/_/Hope",
       "graduated": false
     },
     "jon pardi & midland": {
@@ -18675,11 +18676,11 @@
     "kc and the sunshine band": {
       "artist": "KC and The Sunshine Band",
       "first_discovered": "05 Dec 2026, 18:10",
-      "last_listened": "17 Dec 2026, 01:20",
-      "track": "Keep It Comin' Love",
+      "last_listened": "18 Dec 2026, 00:32",
+      "track": "All I Want",
       "album": "The Best of KC and The Sunshine Band",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/KC%20and%20The%20Sunshine%20Band",
-      "track_url": "https://www.last.fm/music/KC+and+The+Sunshine+Band/_/Keep+It+Comin'+Love",
+      "track_url": "https://www.last.fm/music/KC+and+The+Sunshine+Band/_/All+I+Want",
       "graduated": false
     },
     "jimmie rodgers": {
@@ -19495,9 +19496,9 @@
     "woody herman": {
       "artist": "Woody Herman",
       "first_discovered": "09 Dec 2026, 05:30",
-      "last_listened": "15 Dec 2026, 22:25",
+      "last_listened": "18 Dec 2026, 01:38",
       "track": "Blowing up a Storm",
-      "album": "The Best Of The Big Bands",
+      "album": "Best Of The Big Bands Vol. 2",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Woody%20Herman",
       "track_url": "https://www.last.fm/music/Woody+Herman/_/Blowing+up+a+Storm",
       "graduated": false
@@ -21460,6 +21461,136 @@
       "album": "It’s a Guitar World",
       "artist_url": "https://www.last.fm/user/bonelifer/library/music/Chet%20Atkins",
       "track_url": "https://www.last.fm/music/Chet+Atkins/_/A+Taste+Of+Honey",
+      "graduated": false
+    },
+    "alana springsteen feat. roman alexander": {
+      "artist": "Alana Springsteen feat. Roman Alexander",
+      "first_discovered": "18 Dec 2026, 22:37",
+      "last_listened": "18 Dec 2026, 22:37",
+      "track": "Trying Not To",
+      "album": "History of Breaking Up (Part One)",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Alana%20Springsteen%20feat.%20Roman%20Alexander",
+      "track_url": "https://www.last.fm/music/Alana+Springsteen+feat.+Roman+Alexander/_/Trying+Not+To",
+      "graduated": false
+    },
+    "cpr": {
+      "artist": "CPR",
+      "first_discovered": "18 Dec 2026, 21:24",
+      "last_listened": "18 Dec 2026, 21:24",
+      "track": "Morrison",
+      "album": "Jan Douwe Kroeske presents: The Best of 2 Meter Sessions 1987-2009",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/CPR",
+      "track_url": "https://www.last.fm/music/CPR/_/Morrison",
+      "graduated": false
+    },
+    "gene pitney": {
+      "artist": "Gene Pitney",
+      "first_discovered": "18 Dec 2026, 20:19",
+      "last_listened": "18 Dec 2026, 20:19",
+      "track": "Only Love Can Break a Heart",
+      "album": "AM Gold: 1962",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Gene%20Pitney",
+      "track_url": "https://www.last.fm/music/Gene+Pitney/_/Only+Love+Can+Break+a+Heart",
+      "graduated": false
+    },
+    "noah kahan with kacey musgraves": {
+      "artist": "Noah Kahan with Kacey Musgraves",
+      "first_discovered": "18 Dec 2026, 20:15",
+      "last_listened": "18 Dec 2026, 20:15",
+      "track": "She Calls Me Back",
+      "album": "She Calls Me Back",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Noah%20Kahan%20with%20Kacey%20Musgraves",
+      "track_url": "https://www.last.fm/music/Noah+Kahan+with+Kacey+Musgraves/_/She+Calls+Me+Back",
+      "graduated": false
+    },
+    "pitbull feat. don miguelo": {
+      "artist": "Pitbull feat. Don Miguelo",
+      "first_discovered": "18 Dec 2026, 19:31",
+      "last_listened": "18 Dec 2026, 19:31",
+      "track": "Como Yo Le Doy",
+      "album": "Dale",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Pitbull%20feat.%20Don%20Miguelo",
+      "track_url": "https://www.last.fm/music/Pitbull+feat.+Don+Miguelo/_/Como+Yo+Le+Doy",
+      "graduated": false
+    },
+    "little feat": {
+      "artist": "Little Feat",
+      "first_discovered": "18 Dec 2026, 19:24",
+      "last_listened": "18 Dec 2026, 19:24",
+      "track": "Oh Atlanta",
+      "album": "Dig It: '70s Rock",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Little%20Feat",
+      "track_url": "https://www.last.fm/music/Little+Feat/_/Oh+Atlanta",
+      "graduated": false
+    },
+    "system of a down": {
+      "artist": "System of a Down",
+      "first_discovered": "18 Dec 2026, 19:20",
+      "last_listened": "18 Dec 2026, 19:20",
+      "track": "Toxicity",
+      "album": "Toxicity",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/System%20of%20a%20Down",
+      "track_url": "https://www.last.fm/music/System+of+a+Down/_/Toxicity",
+      "graduated": false
+    },
+    "robin schulz feat. sam martin": {
+      "artist": "Robin Schulz feat. Sam Martin",
+      "first_discovered": "18 Dec 2026, 04:46",
+      "last_listened": "18 Dec 2026, 04:46",
+      "track": "Live and Let Live",
+      "album": "IIII",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Robin%20Schulz%20feat.%20Sam%20Martin",
+      "track_url": "https://www.last.fm/music/Robin+Schulz+feat.+Sam+Martin/_/Live+and+Let+Live",
+      "graduated": false
+    },
+    "the juliana hatfield three": {
+      "artist": "The Juliana Hatfield Three",
+      "first_discovered": "18 Dec 2026, 04:45",
+      "last_listened": "18 Dec 2026, 04:45",
+      "track": "Blame The Stylist",
+      "album": "Whatever, My Love",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Juliana%20Hatfield%20Three",
+      "track_url": "https://www.last.fm/music/The+Juliana+Hatfield+Three/_/Blame+The+Stylist",
+      "graduated": false
+    },
+    "lorrie morgan & sammy kershaw": {
+      "artist": "Lorrie Morgan & Sammy Kershaw",
+      "first_discovered": "18 Dec 2026, 02:56",
+      "last_listened": "18 Dec 2026, 02:56",
+      "track": "3 Seconds",
+      "album": "I Finally Found Someone",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Lorrie%20Morgan%20%26%20Sammy%20Kershaw",
+      "track_url": "https://www.last.fm/music/Lorrie+Morgan+%26+Sammy+Kershaw/_/3+Seconds",
+      "graduated": false
+    },
+    "the foundations": {
+      "artist": "The Foundations",
+      "first_discovered": "18 Dec 2026, 02:42",
+      "last_listened": "18 Dec 2026, 02:42",
+      "track": "Build Me Up Buttercup",
+      "album": "The Classic Sixties Collection - 1969-70",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/The%20Foundations",
+      "track_url": "https://www.last.fm/music/The+Foundations/_/Build+Me+Up+Buttercup",
+      "graduated": false
+    },
+    "cut loose": {
+      "artist": "Cut Loose",
+      "first_discovered": "18 Dec 2026, 02:23",
+      "last_listened": "18 Dec 2026, 02:23",
+      "track": "In 4 The Kill",
+      "album": "Jump Up, Volume 1",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Cut%20Loose",
+      "track_url": "https://www.last.fm/music/Cut+Loose/_/In+4+The+Kill",
+      "graduated": false
+    },
+    "jennifer warnes & bill medley": {
+      "artist": "Jennifer Warnes & Bill Medley",
+      "first_discovered": "18 Dec 2026, 02:14",
+      "last_listened": "18 Dec 2026, 02:14",
+      "track": "(I’ve Had) The Time Of My Life",
+      "album": "Dirty Dancing: The Anniversary Edition",
+      "artist_url": "https://www.last.fm/user/bonelifer/library/music/Jennifer%20Warnes%20%26%20Bill%20Medley",
+      "track_url": "https://www.last.fm/music/Jennifer+Warnes+%26+Bill+Medley/_/%28I%E2%80%99ve+Had%29+The+Time+Of+My+Life",
       "graduated": false
     }
   }
